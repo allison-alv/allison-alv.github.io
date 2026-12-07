@@ -120,6 +120,14 @@ input, select, textarea {
 			color: #4acaa8 !important;
 		}
 
+	#three .features .inner > a h4 {
+		transition: color 0.2s ease-in-out;
+	}
+
+	#three .features .inner > a:hover h4 {
+		color: #4acaa8;
+	}
+
 	strong, b {
 		color: #777;
 		font-weight: 700;
